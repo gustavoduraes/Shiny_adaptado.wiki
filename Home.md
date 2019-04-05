@@ -1,2 +1,1 @@
-# Descrição
-Versão de testes do aplicativo Shiny criado para identificar a probabilidade de formatura de alunos da Graduação da Universidade de Brasília. A versão que se encontra nesse repositório é limitada para o curso de estatística por questões de privacidade de informações, além disso, alguns recursos não estão disponíveis afim de otimizar o tempo de execução do softwate. O relatório completo encontra-se [aqui].(https://github.com/gustavoduraes/Shiny_adaptado/blob/master/TCC_Gustavo_Duraes.pdf).
+#
